@@ -1,0 +1,9 @@
+backend/node_modules/
+backend/.env
+backend/uploads/
+backend/cert.key
+backend/cert.crt
+backend/ca.key
+backend/ca.crt
+frontend/node_modules/
+frontend/.env
